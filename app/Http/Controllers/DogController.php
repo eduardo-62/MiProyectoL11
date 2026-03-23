@@ -8,7 +8,7 @@ class DogController extends Controller
 {
     public function index() {
         $nombre = "Eduardo";
-        $apellido = "eduardo"; // Identidad de sistema
+        $apellido = "Cocom"; // Identidad de sistema
         
         return view('dog.index')
             ->with('minombre', $nombre)

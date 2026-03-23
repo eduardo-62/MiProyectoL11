@@ -1,21 +1,33 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <title>Prueba de Controlador - MiProyectoL11</title>
-    <style>
-        body { font-family: sans-serif; background-color: #f4f4f4; padding: 50px; }
-        .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        h1 { color: #ff2d20; }
-    </style>
-  </head>
-  <body>
-    <div class="card">
-        <h1>¡Hola desde la Vista!</h1>
-        <p><strong>Nombre:</strong> {{$minombre}}</p>
-        <p><strong>Apellido:</strong> {{$miapellido}}</p>
-        <hr>
-        <p>Esta información viene directamente desde el <strong>DogController</strong>.</p>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Componentes Tailwind - MiProyectoL11</title>
+</head>
+<body class="bg-gray-100 h-screen flex flex-col items-center justify-center p-6">
+
+    <div class="max-w-md w-full p-4 mb-4 text-sm text-green-800 rounded-lg bg-green-50 dark:bg-gray-800 dark:text-green-400 shadow-md" role="alert">
+        <span class="font-medium">¡Práctica de Componentes Exitosa!</span> Tailwind CSS está funcionando en el servidor Debian.
     </div>
-  </body>
+
+    <div class="max-w-sm rounded overflow-hidden shadow-lg bg-white p-6 border-t-4 border-blue-500">
+        <div class="px-6 py-4">
+            <div class="font-bold text-xl mb-2 text-gray-800">Perfil del Desarrollador</div>
+            <p class="text-gray-700 text-base">
+                <strong>Nombre:</strong> <span class="text-blue-600">{{$minombre}}</span>
+            </p>
+            <p class="text-gray-700 text-base mt-2">
+                <strong>Apellido:</strong> <span class="text-blue-600">{{$miapellido}}</span>
+            </p>
+        </div>
+        <div class="px-6 pt-4 pb-2">
+            <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">#Laravel11</span>
+            <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">#TailwindCSS</span>
+            <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">#Debian13</span>
+        </div>
+    </div>
+
+</body>
 </html>
